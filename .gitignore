@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+reports/static-analysis.md
+reports/vulture-tests.txt
+reports/before/
+server/accounts.*
